@@ -3,7 +3,7 @@ module github.com/ifaridaiman/document-manager
 go 1.27.4
 
 require (
-	github.com/klippa-app/go-pdfium v1.21.5
+	github.com/klippa-app/go-pdfium v1.21.6
 	github.com/tetratelabs/wazero v1.12.0
 )
 
